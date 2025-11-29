@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+  color: #111;
+  animation: skyPulse 10s ease-in-out infinite;
+}
+
+@keyframes skyPulse {
+  0%   { background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); }
+  50%  { background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); }
+  100% { background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); }
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  animation: fadeIn 1.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+a {
+  color: #1a73e8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0d47a1;
+}
+
+button {
+  cursor: pointer;
+  background: #4fc3f7;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #29b6f6;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.98);
+}
